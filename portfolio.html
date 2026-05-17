@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Mon Portfolio</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: white;
+        }
+
+        header {
+            background: #020617;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            color: #38bdf8;
+        }
+
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        section {
+            padding: 50px;
+            text-align: center;
+        }
+
+        /* ACCUEIL */
+        .accueil img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            border: 4px solid #38bdf8;
+            margin-top: 20px;
+        }
+
+        /* COMPETENCES */
+        table {
+            margin: auto;
+            border-collapse: collapse;
+            width: 70%;
+            margin-top: 20px;
+        }
+
+        th, td {
+            border: 2px solid #38bdf8;
+            padding: 12px;
+        }
+
+        th {
+            background: #38bdf8;
+            color: black;
+        }
+
+        tr:nth-child(even) {
+            background: #1e293b;
+        }
+
+        /* CONTACT */
+        form {
+            max-width: 400px;
+            margin: auto;
+            text-align: left;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: none;
+            border-radius: 5px;
+        }
+
+        button {
+            background: #38bdf8;
+            color: black;
+            padding: 10px;
+            border: none;
+            cursor: pointer;
+            width: 100%;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background: #0ea5e9;
+        }
+
+        footer {
+            background: #020617;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Mon Portfolio</h1>
+    <nav>
+        <a href="#accueil">Accueil</a>
+        <a href="#competences">Compétences</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+
+<section id="accueil" class="accueil">
+    <h2>Junior POATI </h2>
+    <p>Etudiant & Développeur</p>
+
+   
+    <img src="img/pr.JPG" alt="Photo de profil">
+
+    <p>Bonjour à tous, je me nomme Junior POATI actuellement étudiant <br>en licence informatique à l'universitée privée ESCAT</p>
+
+
+</section>
+
+
+<section id="competences">
+    <h2>Mes Compétences</h2>
+
+    <table>
+        <tr>
+            <th>Compétence</th>
+            <th>Niveau</th>
+            <th>Description</th>
+        </tr>
+
+        <tr>
+            <td>HTML</td>
+            <td>Débutant</td>
+            <td>Création de pages web</td>
+        </tr>
+
+        <tr>
+            <td>CSS</td>
+            <td>Débutant</td>
+            <td>Design moderne et responsive</td>
+        </tr>
+
+
+        <tr>
+            <td>Python</td>
+            <td>Intermédiar</td>
+            <td>Programmation générale</td>
+        </tr>
+    </table>
+</section>
+
+
+<section id="contact">
+    <h2>Contactez-moi</h2>
+
+    <form>
+        <label>Nom :</label>
+        <input type="text" placeholder="Votre nom" required>
+
+        <label>Email :</label>
+        <input type="email" placeholder="Votre email" required>
+
+        <label>Message :</label>
+        <textarea rows="5" placeholder="Votre message"></textarea>
+
+        <button type="submit">Envoyer</button>
+    </form>
+</section>
+
+
+
+</body>
+</html>
+
